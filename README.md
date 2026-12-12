@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/HelloWorld233a/SOPHRON/releases"><img alt="Version" src="https://img.shields.io/badge/version-0.1.0--beta.4-8a5a3c"></a>
-  <img alt="Platforms" src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Android-555">
+  <a href="https://github.com/HelloWorld233a/SOPHRON/releases"><img alt="Version" src="https://img.shields.io/badge/version-0.1.0--beta.5-8a5a3c"></a>
+  <img alt="Platforms" src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Android%20%7C%20iPhone-555">
   <img alt="Languages" src="https://img.shields.io/badge/languages-繁中%20%7C%20简中%20%7C%20English-6a7f5a">
   <img alt="Tauri 2" src="https://img.shields.io/badge/Tauri-2-24c8db">
   <img alt="React 19" src="https://img.shields.io/badge/React-19-61dafb">
@@ -29,7 +29,7 @@
 <p align="center">
   <a href="https://helloworld233a.github.io/SOPHRON/"><b>▶ Try it online</b></a> — a demo with sample tasks, timetable and journal, right in your browser (nothing is saved).
   <br>
-  <a href="https://github.com/HelloWorld233a/SOPHRON/releases/latest"><b>⬇ Download</b></a> for macOS, Windows and Android.
+  <a href="https://github.com/HelloWorld233a/SOPHRON/releases/latest"><b>⬇ Download</b></a> for macOS, Windows, Android and iPhone.
 </p>
 
 ---
@@ -59,7 +59,7 @@ SOPHRON is **local-first**: everything stays on your own device. There is no acc
 
 > This repository only distributes installers. The source code is not public at the moment.
 
-**Try it without installing:** [the online demo](https://helloworld233a.github.io/SOPHRON/) runs in your browser, like a demo unit in a shop. It comes with sample tasks, a timetable, journal pages and focus history, and the 3D objects are on. It starts afresh every time and saves nothing. Open it on your phone to see the drawer unit.
+**Try it without installing:** [the online demo](https://helloworld233a.github.io/SOPHRON/) runs in your browser, like a demo unit in a shop. It comes with sample tasks, a timetable, journal pages and focus history, and the 3D objects are on. It starts afresh every time and saves nothing. Open it on your phone to see the drawer unit, and change its look under Settings → Theme. (It has no link to a computer; that is in the app.)
 
 ## 2. Screenshots
 
@@ -79,8 +79,8 @@ The screenshots show demo data.
 
 | Feature | What it does |
 | --- | --- |
-| **Focus timer** | Pomodoro-style focus, short break and long break; your own lengths and auto-start; link a session to a task; today's and the last seven days' statistics; a system notification when a phase ends. The timer keeps exact time even when you switch rooms or the computer sleeps. |
-| **Tasks** | Add, tick off and reorder tasks; three priority levels; notes; filter by open, done or all; start a focus session straight from a task. |
+| **Focus timer** | Pomodoro-style focus, short break and long break; your own lengths and auto-start; link a session to a task; today's and the last seven days' statistics, also by subject; a system notification when a phase ends. The timer keeps exact time even when you switch rooms or the computer sleeps. |
+| **Tasks** | Add, tick off and reorder tasks; three priority levels; due dates; subjects; notes; import from an `.ics` calendar file, or from the calendar on a phone; filter by open, done or all; start a focus session straight from a task. |
 | **Journal** | One page per day with bold, italic, headings, lists and quotes; saves as you type; jump to any date; word count. |
 | **Archive** | A twelve-week focus chart, a month calendar of focus minutes and journal days, focus history, finished tasks and every journal page. |
 | **Timetable** | Your week of classes with subject, time, room, teacher, colour and notes; shows the class in progress and the next one. Set up the periods of your school day (with recess and lunch) and view the week by time or by period; add a class to several days at once, or one subject into many periods in one go; warns about overlaps; when the bell times change, the classes move with them. |
@@ -103,7 +103,12 @@ The idea: **the computer is the desk, the phone is the drawers beside it.** On a
 - Every room has a phone layout of its own: Tasks, Journal, Archive and Timetable fit screens down to 320 px wide.
 - Tablets keep the full desk in landscape. You can move objects by pressing and holding them (a ring fills under your finger), so a swipe never drags anything by accident.
 
-**Coming later: phone ⇄ computer sync.** A phone will pair with the computer over the same Wi-Fi and keep tasks, the timetable, journal pages and focus history in step, with no account and no server, and every sync encrypted. It is still being tested and is not available yet.
+**Phone ⇄ computer sync** (new in beta 5). Pair a phone with the computer over the same Wi-Fi, and tasks, the timetable, journal pages and focus history stay in step: no account, no server, and every sync is encrypted.
+
+1. On the computer: **Settings → Phone → Pair a phone**. It shows 6 digits.
+2. On the phone: tap the clock → **Connect to computer**, choose the computer and type the digits.
+
+Nothing listens on your network until you pair.
 
 <br clear="right">
 
@@ -140,6 +145,7 @@ Download the latest version from [Releases](https://github.com/HelloWorld233a/SO
 | macOS (Apple Silicon) | `SOPHRON_…_macOS_AppleSilicon.dmg` |
 | Windows 10 / 11 (64-bit) | `SOPHRON_…_Windows_x64-setup.exe` |
 | Android phones and tablets (arm64, Android 7.0 or later) | `SOPHRON_…_Android_arm64.apk` |
+| iPhone (experimental, unsigned) | `SOPHRON_…_iOS_unsigned.ipa` |
 
 **macOS**
 
@@ -161,6 +167,12 @@ Download the latest version from [Releases](https://github.com/HelloWorld233a/SO
 4. **Uninstalling deletes your data**, backups included (they are kept inside the app). There is no export on Android yet.
 5. Music files you add play until you close the app; they are not kept in the playlist. Ambient sounds are not affected.
 
+**iPhone (experimental)**
+
+1. The `.ipa` is not signed by Apple, so an iPhone will not install it directly. You need a sideloading tool that signs it with your own Apple ID, or an app such as LiveContainer that runs it.
+2. It has been built and started in a simulator; **please report how it runs on your iPhone.**
+3. Deleting the app deletes your data.
+
 **Basics**
 
 - Click an object to open it; **Desk** at the top left (or `Esc`) takes you back. On a phone, tap a drawer; **Drawers** takes you back.
@@ -175,24 +187,24 @@ shasum -a 256 SOPHRON_*.dmg
 
 ```powershell
 # Windows
-certutil -hashfile SOPHRON_0.1.0-beta.4_Windows_x64-setup.exe SHA256
+certutil -hashfile SOPHRON_0.1.0-beta.5_Windows_x64-setup.exe SHA256
 ```
 
 ## 8. Your data
 
-All of it stays on your device: no account, no analytics, nothing online.
+All of it stays on your own devices: no account, no analytics, nothing online. If you pair a phone, the two talk directly over your Wi-Fi, encrypted.
 
 | System | Location |
 | --- | --- |
 | macOS | `~/Library/Application Support/app.sophron.desktop/` |
 | Windows | `%APPDATA%\app.sophron.desktop\` |
-| Android | Inside the app's own storage (removed when you uninstall) |
+| Android, iPhone | Inside the app's own storage (removed when you uninstall) |
 
 The database is `sophron.db`; automatic backups are in the `backups` folder next to it. The database is also backed up before every upgrade changes it.
 
 ## 9. Development status
 
-**Version: 0.1.0-beta.4 (beta)**
+**Version: 0.1.0-beta.5 (beta)**
 
 | Item | Status |
 | --- | --- |
@@ -200,13 +212,27 @@ The database is `sophron.db`; automatic backups are in the `backups` folder next
 | macOS (Intel) | Not available yet. |
 | Windows 10 / 11 (64-bit) | Installer available. |
 | Android tablets | APK available since beta 3 (landscape, the full desk). |
-| Android phones | **New in beta 4:** the drawer unit (portrait). Built and checked on a computer; **please report how it runs on your phone.** |
-| Phone ⇄ computer sync | Being tested; not available yet. |
+| Android phones | The drawer unit (portrait), since beta 4. Built and checked on a computer; **please report how it runs on your phone.** |
+| iPhone | **New in beta 5:** an unsigned `.ipa` (experimental). |
+| Phone ⇄ computer sync | **New in beta 5**, open to everyone. Same Wi-Fi; please report any trouble. |
 | Code signing | Not signed by an Apple or Microsoft developer yet (see Installation). |
 
 This is a beta and may still have bugs. Use **Back up** in desk settings now and then.
 
-### What's new in 0.1.0-beta.4
+### What's new in 0.1.0-beta.5
+
+- **Phone ⇄ computer sync** is open to everyone.
+- **iPhone:** a first, unsigned build.
+- **Tasks:** due dates, subjects, and import from a calendar.
+- **Focus statistics by subject.**
+- **Windows and Mac:** a small window keeps the desk and no longer turns into the phone's drawers.
+- **Online demo:** choose a look on the phone.
+- Many fixes.
+
+<details>
+<summary>Earlier versions</summary>
+
+**0.1.0-beta.4**
 
 - **Phones:** the drawer unit with its clock and wooden top, and phone layouts for every room.
 - **Three languages:** Traditional Chinese (Taiwan), Simplified Chinese (Singapore) or English only.
@@ -214,9 +240,6 @@ This is a beta and may still have bugs. Use **Back up** in desk settings now and
 - **Never a blank window:** one object that can't be drawn no longer takes the whole desk down.
 - **macOS:** the app is now fully signed (ad hoc), so a downloaded copy is no longer reported as damaged.
 - Many fixes.
-
-<details>
-<summary>Earlier versions</summary>
 
 **0.1.0-beta.3**
 
@@ -239,13 +262,13 @@ This is a beta and may still have bugs. Use **Back up** in desk settings now and
 
 | Layer | Technology |
 | --- | --- |
-| App framework | [Tauri 2](https://tauri.app/): one app for macOS, Windows and Android, drawn by the system's own web engine |
+| App framework | [Tauri 2](https://tauri.app/): one app for macOS, Windows, Android and iPhone, drawn by the system's own web engine |
 | Interface | React 19, TypeScript, Vite |
 | Back end | Rust (2024 edition) |
 | Database | SQLite through rusqlite (WAL mode, versioned migrations) |
 | Text editor | TipTap |
 | Sound | Web Audio API (ambient sounds are synthesised live; no recordings) |
-| Phone link | UDP discovery, SPAKE2 pairing, ChaCha20-Poly1305 encryption (experimental) |
+| Phone link | UDP discovery, SPAKE2 pairing, ChaCha20-Poly1305 encryption |
 
 - **The timer** runs in Rust on wall-clock timestamps, so it stays exact through room changes and sleep.
 - **Migrations back up first**, so an upgrade can't lose data.
@@ -256,7 +279,7 @@ This is a beta and may still have bugs. Use **Back up** in desk settings now and
 
 Planned, with no dates yet:
 
-- Phone ⇄ computer sync for everyone, with pairing by QR code.
+- Pairing a phone by QR code.
 - The Materials drawer: send photos and notes from the phone to a folder on the computer.
 - Code signing for macOS and Windows.
 - Finishing the 3D objects and dropping the “experimental” label.

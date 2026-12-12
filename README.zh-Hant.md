@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/HelloWorld233a/SOPHRON/releases"><img alt="Version" src="https://img.shields.io/badge/version-0.1.0--beta.4-8a5a3c"></a>
-  <img alt="Platforms" src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Android-555">
+  <a href="https://github.com/HelloWorld233a/SOPHRON/releases"><img alt="Version" src="https://img.shields.io/badge/version-0.1.0--beta.5-8a5a3c"></a>
+  <img alt="Platforms" src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Android%20%7C%20iPhone-555">
   <img alt="Languages" src="https://img.shields.io/badge/languages-繁中%20%7C%20简中%20%7C%20English-6a7f5a">
   <img alt="Tauri 2" src="https://img.shields.io/badge/Tauri-2-24c8db">
   <img alt="React 19" src="https://img.shields.io/badge/React-19-61dafb">
@@ -29,7 +29,7 @@
 <p align="center">
   <a href="https://helloworld233a.github.io/SOPHRON/"><b>▶ 線上試用</b></a> — 直接在瀏覽器中試用，內含示範任務、課表與日記（不會儲存任何資料）。
   <br>
-  <a href="https://github.com/HelloWorld233a/SOPHRON/releases/latest"><b>⬇ 下載</b></a> macOS、Windows 與 Android 版本。
+  <a href="https://github.com/HelloWorld233a/SOPHRON/releases/latest"><b>⬇ 下載</b></a> macOS、Windows、Android 與 iPhone 版本。
 </p>
 
 ---
@@ -59,7 +59,7 @@ SOPHRON 採用**本機優先**（local-first）設計：所有資料只儲存在
 
 > 本儲存庫僅發布安裝檔，原始碼目前未公開。
 
-**免安裝試用：** [線上示範版](https://helloworld233a.github.io/SOPHRON/)在瀏覽器中執行，就像店內的展示機，已預先放入示範任務、課表、日記與專注紀錄，3D 物件也已開啟。每次開啟都會重新開始，不會儲存任何資料。用手機開啟，即可看到抽屜櫃版面。
+**免安裝試用：** [線上示範版](https://helloworld233a.github.io/SOPHRON/)在瀏覽器中執行，就像店內的展示機，已預先放入示範任務、課表、日記與專注紀錄，3D 物件也已開啟。每次開啟都會重新開始，不會儲存任何資料。用手機開啟，即可看到抽屜櫃版面，並可在「設定 → 主題」更換外觀。（線上示範版不含電腦連線，該功能在應用程式中提供。）
 
 ## 2. 截圖
 
@@ -70,7 +70,7 @@ SOPHRON 採用**本機優先**（local-first）設計：所有資料只儲存在
 | <img src="docs/images/desk.jpg" alt="書桌" width="420"> | <img src="docs/images/onboarding.jpg" alt="初次設定" width="420"> |
 | **任務** | **課表** |
 | <img src="docs/images/tasks.jpg" alt="任務" width="420"> | <img src="docs/images/timetable.jpg" alt="課表" width="420"> |
-| **檔案** | **唱盤與環境音** |
+| **紀錄** | **唱盤與環境音** |
 | <img src="docs/images/archive.jpg" alt="檔案" width="420"> | <img src="docs/images/mixer.jpg" alt="唱盤與環境音" width="420"> |
 | **書桌設定（含語言）** | **手機版** |
 | <img src="docs/images/settings.jpg" alt="書桌設定" width="420"> | <img src="docs/images/phone-drawers.jpg" alt="手機上的抽屜櫃" width="200"> <img src="docs/images/phone-timetable.jpg" alt="手機上的課表" width="200"> |
@@ -79,10 +79,10 @@ SOPHRON 採用**本機優先**（local-first）設計：所有資料只儲存在
 
 | 功能 | 說明 |
 | --- | --- |
-| **專注計時** | 番茄鐘式的專注、短休息與長休息；可自訂長度與自動開始；可連結正在進行的任務；顯示今日與最近七日統計；每段結束時發出系統通知。切換頁面或電腦進入睡眠時，計時依然準確。 |
-| **任務** | 新增、勾選完成與排序；三級優先順序；備註；依未完成、已完成或全部篩選；可直接從任務開始專注。 |
+| **專注計時** | 番茄鐘式的專注、短休息與長休息；可自訂長度與自動開始；可連結正在進行的任務；顯示今日與最近七日統計，亦可依科目檢視；每段結束時發出系統通知。切換頁面或電腦進入睡眠時，計時依然準確。 |
+| **任務** | 新增、勾選完成與排序；三級優先順序；到期日；科目；備註；可匯入 `.ics` 行事曆檔案，或從手機行事曆匯入；依未完成、已完成或全部篩選；可直接從任務開始專注。 |
 | **日記** | 每日一頁，支援粗體、斜體、標題、清單與引言；輸入時自動儲存；可跳至任何日期；顯示字數。 |
-| **檔案** | 十二週專注圖表、顯示每日專注分鐘與日記的月曆、專注紀錄、已完成任務及所有日記頁面。 |
+| **紀錄** | 十二週專注圖表、顯示每日專注分鐘與日記的月曆、專注紀錄、已完成任務及所有日記頁面。 |
 | **課表** | 每週課程，可設定科目、時間、教室、老師、顏色與備註；顯示目前與下一堂課。可設定每日節次（含下課與午休），依時間或依節次檢視整週；一次將課程加到多天，或將同一科目批次放入多個節次；課程重疊時提示；更改上下課時間時，課程會一併移動。 |
 | **唱盤** | 播放您自己的音樂檔案：播放清單、重複、隨機、音量及可拖曳的進度列。也可切換為環境音模式，自由混合雨聲、雷聲、風聲、海浪、壁爐，以及白噪音、粉紅噪音與棕噪音，並提供八組預設。 |
 | **便利貼及其他** | 便利貼（其中一款可以掀起，下方藏有秘密空間，可設定密碼）、鬧鐘、桌曆與一包洋芋片。 |
@@ -96,14 +96,19 @@ SOPHRON 採用**本機優先**（local-first）設計：所有資料只儲存在
 
 設計概念：**電腦是書桌，手機是書桌旁的抽屜櫃。** 在手機上（Android，直向），SOPHRON 不會把整張書桌硬塞進小螢幕，而是顯示一座白色五層抽屜櫃：
 
-- **抽屜：** 任務、日記、課表、資料與檔案。每個抽屜貼著一張便利貼，寫著裡面的內容：未完成任務數量、今天的日期、目前或下一堂課。
+- **抽屜：** 任務、日記、課表、資料與紀錄。每個抽屜貼著一張便利貼，寫著裡面的內容：未完成任務數量、今天的日期、目前或下一堂課。
 - **木製櫃頂** 橫跨整個螢幕，使用與電腦書桌相同的木紋。在電腦上更換木紋，手機也會跟著改變，兩者就像同一套家具。
 - **櫃頂時鐘** 顯示時間、日期與下一堂課（或本堂何時下課），專注時則顯示剩餘時間。點選時鐘可開啟「專注」與「設定」。
 - **拉開抽屜** 即進入該功能，畫面顏色與抽屜內部一致；點選左上角「抽屜」返回。
-- 每個功能都有專為手機設計的版面，任務、日記、檔案與課表在寬度 320 px 的螢幕上也能完整顯示。
+- 每個功能都有專為手機設計的版面，任務、日記、紀錄與課表在寬度 320 px 的螢幕上也能完整顯示。
 - 平板維持橫向的完整書桌。長按物件（手指下方會出現逐漸填滿的圓圈）才能移動，滑動時不會誤拖物件。
 
-**即將推出：手機 ⇄ 電腦同步。** 手機將可在同一 Wi-Fi 下與電腦配對，同步任務、課表、日記與專注紀錄，不需要帳號，也不經過伺服器，每次同步皆經過加密。此功能仍在測試中，目前尚未開放。
+**手機 ⇄ 電腦同步**（beta 5 新增）。手機與電腦在同一 Wi-Fi 下配對後，任務、課表、日記與專注紀錄即會保持同步，不需要帳號，也不經過伺服器，每次同步皆經過加密。
+
+1. 在電腦上開啟**設定 → 手機 → 配對手機**，畫面會顯示 6 位數字。
+2. 在手機上點選時鐘 → **連線電腦**，選擇您的電腦並輸入該 6 位數字。
+
+在您配對之前，程式不會在網路上開放任何連線。
 
 <br clear="right">
 
@@ -140,6 +145,7 @@ SOPHRON 採用**本機優先**（local-first）設計：所有資料只儲存在
 | macOS（Apple Silicon） | `SOPHRON_…_macOS_AppleSilicon.dmg` |
 | Windows 10 / 11（64 位元） | `SOPHRON_…_Windows_x64-setup.exe` |
 | Android 手機與平板（arm64，Android 7.0 以上） | `SOPHRON_…_Android_arm64.apk` |
+| iPhone（實驗版，未簽署） | `SOPHRON_…_iOS_unsigned.ipa` |
 
 **macOS**
 
@@ -161,10 +167,16 @@ SOPHRON 採用**本機優先**（local-first）設計：所有資料只儲存在
 4. **解除安裝會一併刪除資料**，包括備份（備份也存放在應用程式內）。Android 版目前尚無匯出功能。
 5. 加入的音樂檔案在關閉應用程式前都可播放，但不會保留在播放清單中。環境音不受影響。
 
+**iPhone（實驗版）**
+
+1. 此 `.ipa` 未經 Apple 簽署，iPhone 無法直接安裝。您需要使用側載工具，以自己的 Apple ID 簽署後安裝，或使用 LiveContainer 等應用程式執行。
+2. 此版本已在模擬器上編譯並啟動，**歡迎回報在您 iPhone 上的使用情況。**
+3. 刪除應用程式會一併刪除資料。
+
 **基本操作**
 
 - 點選物件即可開啟；點選左上角**書桌**（或按 `Esc`）返回。在手機上點選抽屜開啟，點選**抽屜**返回。
-- `⌘`（Windows 為 `Ctrl`）+ `1` 至 `6`：書桌、專注、任務、日記、檔案、課表。
+- `⌘`（Windows 為 `Ctrl`）+ `1` 至 `6`：書桌、專注、任務、日記、紀錄、課表。
 
 **驗證下載檔案。** 每個版本都附有 `SHA256SUMS.txt`：
 
@@ -175,24 +187,24 @@ shasum -a 256 SOPHRON_*.dmg
 
 ```powershell
 # Windows
-certutil -hashfile SOPHRON_0.1.0-beta.4_Windows_x64-setup.exe SHA256
+certutil -hashfile SOPHRON_0.1.0-beta.5_Windows_x64-setup.exe SHA256
 ```
 
 ## 8. 您的資料
 
-所有資料都只存在您的裝置上：沒有帳號、沒有使用分析，也不會連上網路。
+所有資料都只存在您自己的裝置上：沒有帳號、沒有使用分析，也不會上傳至網際網路。若您配對手機，兩部裝置會透過您的 Wi-Fi 直接以加密方式連線。
 
 | 系統 | 位置 |
 | --- | --- |
 | macOS | `~/Library/Application Support/app.sophron.desktop/` |
 | Windows | `%APPDATA%\app.sophron.desktop\` |
-| Android | 應用程式自身的儲存空間（解除安裝時會一併刪除） |
+| Android、iPhone | 應用程式自身的儲存空間（解除安裝時會一併刪除） |
 
 資料庫檔案為 `sophron.db`，自動備份存放在同一位置的 `backups` 資料夾中。每次升級變更資料庫前，也會先自動備份。
 
 ## 9. 開發狀態
 
-**版本：0.1.0-beta.4（測試版）**
+**版本：0.1.0-beta.5（測試版）**
 
 | 項目 | 狀態 |
 | --- | --- |
@@ -200,13 +212,27 @@ certutil -hashfile SOPHRON_0.1.0-beta.4_Windows_x64-setup.exe SHA256
 | macOS（Intel） | 尚未提供。 |
 | Windows 10 / 11（64 位元） | 已提供安裝檔。 |
 | Android 平板 | 自 beta 3 起提供 APK（橫向，完整書桌）。 |
-| Android 手機 | **beta 4 新增：** 抽屜櫃版面（直向）。已在電腦上編譯與檢查，**歡迎回報在您手機上的使用情況。** |
-| 手機 ⇄ 電腦同步 | 測試中，尚未開放。 |
+| Android 手機 | 自 beta 4 起提供抽屜櫃版面（直向）。已在電腦上編譯與檢查，**歡迎回報在您手機上的使用情況。** |
+| iPhone | **beta 5 新增：** 未簽署的 `.ipa`（實驗版）。 |
+| 手機 ⇄ 電腦同步 | **beta 5 起向所有人開放。** 須連接同一 Wi-Fi，如有問題歡迎回報。 |
 | 程式碼簽署 | 尚未取得 Apple 或 Microsoft 開發者簽署（請見「安裝」）。 |
 
 此為測試版，可能仍有錯誤。建議不時使用書桌設定中的**備份**功能。
 
-### 0.1.0-beta.4 更新重點
+### 0.1.0-beta.5 更新重點
+
+- **手機 ⇄ 電腦同步** 正式向所有人開放。
+- **iPhone：** 首個版本（未簽署）。
+- **任務：** 新增到期日、科目，並可從行事曆匯入。
+- **專注統計** 可依科目檢視。
+- **Windows 與 Mac：** 視窗縮小後會維持書桌版面，不再變成手機的抽屜櫃。
+- **線上示範版：** 手機上可更換外觀。
+- 修正多項錯誤。
+
+<details>
+<summary>舊版本</summary>
+
+**0.1.0-beta.4**
 
 - **手機版：** 附時鐘與木製櫃頂的抽屜櫃，每個功能都有手機專用版面。
 - **三種語言：** 繁體中文（台灣）、简体中文（新加坡）或 English。
@@ -214,9 +240,6 @@ certutil -hashfile SOPHRON_0.1.0-beta.4_Windows_x64-setup.exe SHA256
 - **畫面不再整片空白：** 單一物件出錯不會再拖垮整張書桌。
 - **macOS：** 應用程式現已完整簽署（ad hoc），下載後不會再顯示「已損毀」。
 - 修正多項錯誤。
-
-<details>
-<summary>舊版本</summary>
 
 **0.1.0-beta.3**
 
@@ -239,13 +262,13 @@ certutil -hashfile SOPHRON_0.1.0-beta.4_Windows_x64-setup.exe SHA256
 
 | 層級 | 技術 |
 | --- | --- |
-| 應用程式框架 | [Tauri 2](https://tauri.app/)：同一套程式支援 macOS、Windows 與 Android，以系統內建的網頁引擎繪製介面 |
+| 應用程式框架 | [Tauri 2](https://tauri.app/)：同一套程式支援 macOS、Windows、Android 與 iPhone，以系統內建的網頁引擎繪製介面 |
 | 介面 | React 19、TypeScript、Vite |
 | 後端 | Rust（2024 edition） |
 | 資料庫 | SQLite，透過 rusqlite（WAL 模式、版本化遷移） |
 | 文字編輯器 | TipTap |
 | 音效 | Web Audio API（環境音即時合成，不使用錄音檔） |
-| 手機連線 | UDP 探索、SPAKE2 配對、ChaCha20-Poly1305 加密（實驗功能） |
+| 手機連線 | UDP 探索、SPAKE2 配對、ChaCha20-Poly1305 加密 |
 
 - **計時器** 在 Rust 端以實際時間戳記運作，切換頁面或睡眠後依然準確。
 - **資料庫遷移前先備份**，升級時不會遺失資料。
@@ -256,7 +279,7 @@ certutil -hashfile SOPHRON_0.1.0-beta.4_Windows_x64-setup.exe SHA256
 
 以下項目已在規劃中，尚無確定日期：
 
-- 手機 ⇄ 電腦同步正式開放，並支援以 QR Code 配對。
+- 以 QR Code 配對手機。
 - 資料抽屜：將相片與筆記從手機傳送到電腦上的資料夾。
 - macOS 與 Windows 程式碼簽署。
 - 完成 3D 物件並移除「實驗功能」標示。
