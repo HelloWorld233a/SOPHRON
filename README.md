@@ -224,7 +224,7 @@ This is a beta and may still have bugs. Use **Back up** in desk settings now and
 - On a phone, tap the clock and open Settings → Appearance → Change. Switch between Drawers, Simple and Liquid glass without enabling developer settings.
 - Choose Add a theme to import a [theme ZIP](themes) or edit a copy of your current look.
 - Fixes cover quick returns to the desk, 3D memo text sizing and the Tasks view.
-- Phone and computer pairing and sync remain available. Remote control is disabled in this release.
+- Phone and computer pairing and sync remain available. Remote control is off by default and available only in developer settings.
 
 ### What's new in 0.1.0-beta.5
 
