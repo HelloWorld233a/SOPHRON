@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/HelloWorld233a/SOPHRON/releases"><img alt="Version" src="https://img.shields.io/badge/version-0.1.0--beta.5-8a5a3c"></a>
+  <a href="https://github.com/HelloWorld233a/SOPHRON/releases"><img alt="Version" src="https://img.shields.io/badge/version-0.1.0--beta.6-8a5a3c"></a>
   <img alt="Platforms" src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Android%20%7C%20iPhone-555">
   <img alt="Languages" src="https://img.shields.io/badge/languages-繁中%20%7C%20简中%20%7C%20English-6a7f5a">
   <img alt="Tauri 2" src="https://img.shields.io/badge/Tauri-2-24c8db">
@@ -187,7 +187,7 @@ shasum -a 256 SOPHRON_*.dmg
 
 ```powershell
 # Windows
-certutil -hashfile SOPHRON_0.1.0-beta.5_Windows_x64-setup.exe SHA256
+certutil -hashfile SOPHRON_0.1.0-beta.6_Windows_x64-setup.exe SHA256
 ```
 
 ## 8. Your data
@@ -204,7 +204,7 @@ The database is `sophron.db`; automatic backups are in the `backups` folder next
 
 ## 9. Development status
 
-**Version: 0.1.0-beta.5 (beta)**
+**Version: 0.1.0-beta.6 (beta)**
 
 | Item | Status |
 | --- | --- |
@@ -218,6 +218,13 @@ The database is `sophron.db`; automatic backups are in the `backups` folder next
 | Code signing | Not signed by an Apple or Microsoft developer yet (see Installation). |
 
 This is a beta and may still have bugs. Use **Back up** in desk settings now and then.
+
+### What's new in 0.1.0-beta.6
+
+- On a phone, tap the clock and open Settings → Appearance → Change. Switch between Drawers, Simple and Liquid glass without enabling developer settings.
+- Choose Add a theme to import a [theme ZIP](themes) or edit a copy of your current look.
+- Fixes cover quick returns to the desk, 3D memo text sizing and the Tasks view.
+- Phone and computer pairing and sync remain available. Remote control is disabled in this release.
 
 ### What's new in 0.1.0-beta.5
 

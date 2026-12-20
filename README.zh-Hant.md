@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/HelloWorld233a/SOPHRON/releases"><img alt="Version" src="https://img.shields.io/badge/version-0.1.0--beta.5-8a5a3c"></a>
+  <a href="https://github.com/HelloWorld233a/SOPHRON/releases"><img alt="Version" src="https://img.shields.io/badge/version-0.1.0--beta.6-8a5a3c"></a>
   <img alt="Platforms" src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Android%20%7C%20iPhone-555">
   <img alt="Languages" src="https://img.shields.io/badge/languages-繁中%20%7C%20简中%20%7C%20English-6a7f5a">
   <img alt="Tauri 2" src="https://img.shields.io/badge/Tauri-2-24c8db">
@@ -187,7 +187,7 @@ shasum -a 256 SOPHRON_*.dmg
 
 ```powershell
 # Windows
-certutil -hashfile SOPHRON_0.1.0-beta.5_Windows_x64-setup.exe SHA256
+certutil -hashfile SOPHRON_0.1.0-beta.6_Windows_x64-setup.exe SHA256
 ```
 
 ## 8. 您的資料
@@ -204,7 +204,7 @@ certutil -hashfile SOPHRON_0.1.0-beta.5_Windows_x64-setup.exe SHA256
 
 ## 9. 開發狀態
 
-**版本：0.1.0-beta.5（測試版）**
+**版本：0.1.0-beta.6（測試版）**
 
 | 項目 | 狀態 |
 | --- | --- |
@@ -218,6 +218,13 @@ certutil -hashfile SOPHRON_0.1.0-beta.5_Windows_x64-setup.exe SHA256
 | 程式碼簽署 | 尚未取得 Apple 或 Microsoft 開發者簽署（請見「安裝」）。 |
 
 此為測試版，可能仍有錯誤。建議不時使用書桌設定中的**備份**功能。
+
+### 0.1.0-beta.6 更新重點
+
+- 手機點選時鐘，打開「設定 → 外觀 → 更換」，即可切換抽屜、簡約和液態玻璃，毋須開啟開發人員選項。
+- 選擇「新增主題」即可匯入[主題 ZIP](themes)，或以目前的外觀為基礎自行編輯。
+- 修正快速返回桌面時的切換動畫、3D 便條紙文字縮放和任務頁面的顯示問題。
+- 手機與電腦仍可配對同步。此版本未開放遙控器。
 
 ### 0.1.0-beta.5 更新重點
 
